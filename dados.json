@@ -1,11 +1,11 @@
 {
   "meta": {
     "pageTitle": "São Luiz Teatro Municipal — Sala Luis Miguel Cintra | Rider Técnico / Technical Rider 2026–2027",
-    "topbarBrand": "SLMC · Rider Técnico",
+    "topbarBrand": "Sala Luis Miguel Cintra · Rider Técnico",
     "logoSrc": "imagens/logo-sao-luiz.png",
     "logoAlt": "São Luiz Teatro Municipal",
     "institution": "São Luiz Teatro Municipal",
-    "venue": "Sala Luis Miguel Cintra",
+    
     "riderLabel": "Rider Técnico <em>Technical rider</em> · 2026 / 2027",
     "footerLeft": "<strong>São Luiz Teatro Municipal</strong> · Sala Luis Miguel Cintra · Rider Técnico / <em>Technical Rider</em>",
     "footerRight": "Temporada 2026 / 2027 · Rua António Maria Cardoso, 38, 1200-027 Lisboa"
@@ -16,7 +16,7 @@
       "label": "Info"
     },
     {
-      "href": "#sala",
+      "href": "#sala-lmc",
       "label": "1. Sala"
     },
     {
@@ -38,6 +38,10 @@
     {
       "href": "#comunicacoes",
       "label": "6. Comunicações"
+    },
+    {
+      "href": "#anexos",
+      "label": "7. Anexos"
     }
   ],
   "heroFigure": {
@@ -109,7 +113,7 @@
           "type": "info_grid",
           "cards": [
             {
-              "neutral": true,
+              "neutral": false,
               "items": [
                 {
                   "html": "<strong>Direção Técnica</strong> <em>Technical Management</em>: João Chicó — <a href=\"mailto:joaochico@egeac.pt\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">joaochico@egeac.pt</a>",
@@ -131,14 +135,14 @@
               "title": "Contactos da Equipa <em>Contacts</em>"
             },
             {
-              "neutral": false,
+              "neutral": true,
               "items": [
                 {
-                  "html": "Para aceder à visita virtual em 3D das zonas de público e de bastidores do São Luiz Teatro Municipal <a href=\"https://visit.museum360tour.com/virtual-tours/sao-luiz-theatre\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">clique aqui</a>.",
+                  "html": "Para aceder à visita virtual em 3D das zonas de público e de bastidores do São Luiz Teatro Municipal <a href=\"https://my.matterport.com/show/?m=Wyy7hs77eEv\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">clique aqui</a>.",
                   "class": ""
                 },
                 {
-                  "html": "To view the 3D virtual tour of the São Luiz Theatre public and backstage areas <a href=\"https://visit.museum360tour.com/virtual-tours/sao-luiz-theatre\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">click here</a>.",
+                  "html": "To view the 3D virtual tour of the São Luiz Theatre public and backstage areas <a href=\"https://my.matterport.com/show/?m=Wyy7hs77eEv\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">click here</a>.",
                   "class": "en-line"
                 }
               ],
@@ -146,10 +150,22 @@
             }
           ]
         },
+  
+                  {
+          "type": "figure",
+          "src": "imagens/entrada-atrio.jpg",
+          "alt": "Entrada e átrio do São Luiz Teatro Municipal",
+          "caption": "© Estelle Valente"
+        },
         {
           "type": "subchapter",
           "title": "Horários <em>Operating Hours</em>"
         },
+     {
+      "href": "#sala-lmc",
+      "label": "1. Sala"
+    },
+    
         {
           "type": "table",
           "headers": [
@@ -157,6 +173,7 @@
               "html": "Setor <em>Department</em>",
               "class": ""
             },
+        
             {
               "html": "Horário <em>Schedule</em>",
               "class": ""
@@ -177,7 +194,7 @@
                   "html": "Todos os dias das 15h às 19h. Em dias de espetáculo funciona até à hora de início do mesmo e em dias de sessões matinais, abre uma hora antes do início.\n              <span class=\"en-sub\">Daily from 3 pm to 7 pm. On performance days, it remains open until the start of the show, and on morning session days, it opens one hour before the start.</span>"
                 },
                 {
-                  "html": "A bilheteira encerra nos dias 1 de janeiro, Domingo de Páscoa, 1 de maio, entre 1 a 31 de agosto e nos dias 23, 24, 25 e 31 de dezembro.\n              <span class=\"en-sub\">The box office is closed on January 1st, Easter Sunday, May 1st, from August 1st to 31st, and on December 23rd, 24th, 25th, and 31st.</span>"
+                  "html": "A bilheteira encerra nos dias 1 de janeiro, Domingo de Páscoa, 1 de maio, de 1 a 31 de agosto e nos dias 23, 24, 25 e 31 de dezembro.\n              <span class=\"en-sub\">The box office is closed on January 1st, Easter Sunday, May 1st, from August 1st to 31st, and on December 23rd, 24th, 25th, and 31st.</span>"
                 }
               ]
             },
@@ -197,14 +214,10 @@
             }
           ]
         },
-        {
-          "type": "figure",
-          "src": "imagens/entrada-atrio.jpg",
-          "alt": "Entrada e átrio do São Luiz Teatro Municipal",
-          "caption": "© Estelle Valente"
-        },
+      
         {
           "type": "subchapter",
+          "id": "sala-lmc",
           "title": "Sala Luis Miguel Cintra"
         },
         {
@@ -215,8 +228,8 @@
         },
         {
           "type": "bilingual_intro",
-          "pt": "A Sala Luis Miguel Cintra, até 2016 nomeada como Sala Principal, tem arquitetura à italiana, sendo composta por primeira e segunda plateias, frisas, primeiro e segundo balcão, e camarotes. Com lotação máxima de 667 espectadores e um palco amplo dispõe ainda de fosso de orquestra e foi concebida para grandes apresentações. Pelos seus dourados e vermelhos, o seu enorme e inconfundível lustre e o seu teto pintado, mantém o encanto de finais do século XIX com que o São Luiz abriu portas e deslumbrou a cidade em 1894.",
-          "en": "The Sala Luis Miguel Cintra, named until 2016 as Sala Principal, has an Italian style architecture, organized with 1st and 2nd main seats, gallery, boxes, and 1st and 2nd balconies. With maximum occupation of 667 seats and a wide stage it also includes an orchestra pit which is prepared for large presentations. With its red velvet and gold, the enormous and unmistakeable chandelier and the painted ceiling, this venue retains all the late 19th century charm with which it first opened its doors in 1894."
+          "pt": "A Sala Luis Miguel Cintra, até 2016 nomeada como Sala Principal, tem arquitetura à italiana, sendo composta por primeira e segunda plateias, frisas, primeiro e segundo balcão, e camarotes. Com lotação máxima de 683 espectadores e um palco amplo dispõe ainda de fosso de orquestra e foi concebida para grandes apresentações. Pelos seus dourados e vermelhos, o seu enorme e inconfundível lustre e o seu teto pintado, mantém o encanto de finais do século XIX com que o São Luiz abriu portas e deslumbrou a cidade em 1894.",
+          "en": "The Sala Luis Miguel Cintra, named until 2016 as Sala Principal, has an Italian style architecture, organized with 1st and 2nd main seats, gallery, boxes, and 1st and 2nd balconies. With maximum occupation of 683 seats and a wide stage it also includes an orchestra pit which is prepared for large presentations. With its red velvet and gold, the enormous and unmistakeable chandelier and the painted ceiling, this venue retains all the late 19th century charm with which it first opened its doors in 1894."
         }
       ]
     },
@@ -278,7 +291,7 @@
                   "html": "Frisas <span class=\"en-sub\">Boxes</span>"
                 },
                 {
-                  "html": "40",
+                  "html": "48",
                   "class": "col-qty"
                 }
               ]
@@ -354,7 +367,7 @@
                   "html": "Camarotes 2ª Lateral <span class=\"en-sub\">2nd Tier Side Boxes</span>"
                 },
                 {
-                  "html": "28",
+                  "html": "36",
                   "class": "col-qty"
                 }
               ]
@@ -607,7 +620,7 @@
               ]
             },
             {
-              "note": "<strong>Nota</strong> <em>Note</em>: O chão do palco fica a 1,50m da cota 0 do Portão de carga · <em>The stage floor is 1.50m above the loading gate's ground level</em>",
+              "note": "<strong>Nota</strong>: O chão do palco fica a 1,50m da cota 0 do Portão de carga · <em>Note: The stage floor is 1.50m above the loading gate's ground level</em>",
               "colspan": 4
             }
           ]
@@ -620,18 +633,18 @@
           "type": "info_grid",
           "cards": [
             {
-              "neutral": true,
+              "neutral": false,
               "items": [
                 {
-                  "html": "• Palco sem inclinação <span class=\"en-sub\">Unraked stage</span>",
+                  "html": "Palco sem inclinação <span class=\"en-sub\">Unraked stage</span>",
                   "class": ""
                 },
                 {
-                  "html": "• Cortina corta-fogo <span class=\"en-sub\">Safety Curtain</span>",
+                  "html": "Cortina corta-fogo <span class=\"en-sub\">Safety Curtain</span>",
                   "class": ""
                 },
                 {
-                  "html": "• Pano de Boca (apenas abertura à alemã manual) <span class=\"en-sub\">House Curtain (manual fly opening only)</span>",
+                  "html": "Pano de Boca (apenas abertura à alemã manual) <span class=\"en-sub\">House Curtain (manual fly opening only)</span>",
                   "class": ""
                 }
               ],
@@ -641,19 +654,19 @@
               "neutral": true,
               "items": [
                 {
-                  "html": "• Palco <span class=\"en-sub\">Stage</span>",
+                  "html": "Palco <span class=\"en-sub\">Stage</span>",
                   "class": ""
                 },
                 {
-                  "html": "• Plateia <span class=\"en-sub\">Stalls Level</span>",
+                  "html": "Plateia <span class=\"en-sub\">Stalls Level</span>",
                   "class": ""
                 },
                 {
-                  "html": "• Sub-Palco <span class=\"en-sub\">Understage</span>",
+                  "html": "Sub-Palco <span class=\"en-sub\">Understage</span>",
                   "class": ""
                 },
                 {
-                  "html": "• Sub-Plateia (apenas plataforma central) <span class=\"en-sub\">Under-Stalls (central platform only)</span>",
+                  "html": "Sub-Plateia (apenas plataforma central) <span class=\"en-sub\">Under-Stalls (central platform only)</span>",
                   "class": ""
                 }
               ],
@@ -665,7 +678,7 @@
           "type": "info_grid",
           "cards": [
             {
-              "neutral": true,
+              "neutral": false,
               "items": [
                 {
                   "html": "As régies situam-se atrás da segunda plateia, por debaixo do primeiro balcão. A régie de luz e vídeo fica à direita e a de som à esquerda de cena, separadas pela coxia central.",
@@ -1073,7 +1086,7 @@
               ]
             },
             {
-              "note": "<strong>Nota</strong> <em>Note</em>: As varas laterais operam diretamente por baixo das varandas técnicas. · <em>The side bars operate directly underneath the fly floors.</em>",
+              "note": "<strong>Nota</strong>: As varas laterais operam diretamente por baixo das varandas técnicas. · <em>Note: The side bars operate directly underneath the fly floors.</em>",
               "colspan": 6
             }
           ]
@@ -1174,7 +1187,7 @@
               "class": ""
             },
             {
-              "html": "<strong>Configurações:</strong> 2 configurações disponíveis (Grande e Pequena). <span class=\"en-sub\">Configurations: 2 available setups (Large and Small).</span>",
+              "html": "<strong>Configurações:</strong> 2 configurações disponíveis: Grande e Pequena. <span class=\"en-sub\">Configurations: 2 available setups: Large and Small.</span>",
               "class": ""
             }
           ],
@@ -1248,7 +1261,7 @@
             {
               "cells": [
                 {
-                  "html": "Meios de fundos (flanela de lã preta) <em>Half-backcloths (black wool serge)</em>",
+                  "html": "Meios fundos (flanela de lã preta) <em>Half-backcloths (black wool serge)</em>",
                   "class": "col-type"
                 },
                 {
@@ -1463,7 +1476,7 @@
             {
               "cells": [
                 {
-                  "html": "Praticáveis Nivoflex Professional <em>Nivoflex Professional platforms</em>",
+                  "html": "<a href=\"https://www.schnakenberg.de/en/mobile-platform-systems/nivoflex-scissor-platforms/nivoflex-professional.html\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Praticáveis Nivoflex Professional</a> <em>Nivoflex Professional platforms</em>",
                   "class": "col-type"
                 },
                 {
@@ -1479,19 +1492,22 @@
                   "class": "col-num"
                 },
                 {
-                  "html": "Regulável <em>Adjustable</em>",
-                  "class": "col-num"
+                  
+                  "html": "Regulável em Incrementos de 20 cm (máx. 100 cm)<br><em>Adjustable in 20 cm increments (max. 100 cm)</em>",
+                  "class": "col-num",
+                  "rowspan": 2
                 },
                 {
                   "html": "750 kg/m²",
-                  "class": "col-num"
+                  "class": "col-num",
+                  "rowspan": 2
                 }
               ]
             },
             {
               "cells": [
                 {
-                  "html": "Praticáveis Mott Stage Universal <em>Mott Stage Universal platforms</em>",
+                  "html": "<a href=\"https://mott.de/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Praticáveis Mott Stage Universal</a> <em>Mott Stage Universal platforms</em>",
                   "class": "col-type"
                 },
                 {
@@ -1504,14 +1520,6 @@
                 },
                 {
                   "html": "1,00m",
-                  "class": "col-num"
-                },
-                {
-                  "html": "Regulável <em>Adjustable</em>",
-                  "class": "col-num"
-                },
-                {
-                  "html": "750 kg/m²",
                   "class": "col-num"
                 }
               ]
@@ -1631,7 +1639,7 @@
             {
               "cells": [
                 {
-                  "html": "Tripés <em>Tripods</em> — <a href=\"https://www.thomann.pt/varytec_wind_up_85_kg.htm\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Varytec Wind Up 85 kg TÜV</a>",
+                  "html": "<a href=\"https://www.thomann.pt/varytec_wind_up_85_kg.htm\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Tripés Varytec Wind Up 85 kg TÜV</a><em>Tripods</em>",
                   "class": "col-type"
                 },
                 {
@@ -1779,7 +1787,7 @@
                   "class": "col-qty"
                 },
                 {
-                  "html": "Cor: vermelho · A <em>H</em>: 46 to 52cm <span class=\"en-sub\">Colour: red</span>"
+                  "html": "Cor: vermelho · h: 46 to 52cm <span class=\"en-sub\">Colour: red</span>"
                 }
               ]
             },
@@ -1797,7 +1805,7 @@
                   "class": "col-qty"
                 },
                 {
-                  "html": "Cor: vermelho · A <em>H</em>: 44 to 57cm <span class=\"en-sub\">Colour: red</span>"
+                  "html": "Cor: vermelho · h: 44 to 57cm <span class=\"en-sub\">Colour: red</span>"
                 }
               ]
             },
@@ -1815,7 +1823,7 @@
                   "class": "col-qty"
                 },
                 {
-                  "html": "Cor: vermelho · A <em>H</em>: 70 to 83cm <span class=\"en-sub\">Colour: red</span>"
+                  "html": "Cor: vermelho · h: 70 to 83cm <span class=\"en-sub\">Colour: red</span>"
                 }
               ]
             },
@@ -1873,7 +1881,26 @@
                 }
               ]
             },
+          
             {
+              "cells": [
+                {
+                  "html": "Tabuleiros para acessórios de Percussão <em>Percussion accessory trays</em>",
+                  "class": "col-type"
+                },
+                {
+                  "html": "<a href=\"https://kolberg.com/en/Percussion-trap-tray-wood/230\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Kolberg 230</a>"
+                },
+                {
+                  "html": "4",
+                  "class": "col-qty"
+                },
+                {
+                  "html": "Material: madeira <span class=\"en-sub\">Material: wood</span>"
+                }
+              ]
+            },
+              {
               "cells": [
                 {
                   "html": "Luzes duplas para estante <em>Double music stand lights</em>",
@@ -1888,24 +1915,6 @@
                 },
                 {
                   "html": "—"
-                }
-              ]
-            },
-            {
-              "cells": [
-                {
-                  "html": "Tabuleiros para acessórios de Perc. <em>Percussion accessory trays</em>",
-                  "class": "col-type"
-                },
-                {
-                  "html": "<a href=\"https://kolberg.com/en/Percussion-trap-tray-wood/230\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Kolberg 230</a>"
-                },
-                {
-                  "html": "4",
-                  "class": "col-qty"
-                },
-                {
-                  "html": "Material: madeira <span class=\"en-sub\">Material: wood</span>"
                 }
               ]
             },
@@ -2008,6 +2017,12 @@
             }
           ]
         },
+                {
+          "type": "figure",
+          "src": "imagens/varas-luz.jpg",
+          "alt": "Vista da plateia e boca de cena da Sala Luis Miguel Cintra",
+          "caption": "© Estelle Valente"
+        },
         {
           "type": "subchapter",
           "title": "3.1. Projetores Convencionais <em>Conventional Fixtures</em>"
@@ -2052,10 +2067,10 @@
                   "class": "col-qty"
                 },
                 {
-                  "html": "Zoom 15º/40º · 2kW · Fixos na FOH <span class=\"en-sub\">Fixed Lighting</span>"
+                  "html": "Zoom 15º/40º · 2kW · <strong>Fixos na FOH</strong> <span class=\"en-sub\"><strong>Fixed FOH Lighting</strong></span>"
                 },
                 {
-                  "html": "14 Porta-Filtros <em>Color Frame</em> · 14 Porta-Gobos <em>Gobo holders</em> · 14 Iris"
+                  "html": "14 Porta-Filtros <em>Color Frame</em><br>14 Porta-Gobos <em>Gobo holders</em><br>14 Iris"
                 }
               ]
             },
@@ -2069,10 +2084,10 @@
                   "class": "col-qty"
                 },
                 {
-                  "html": "Zoom 11º/26º · Fixos na FOH <span class=\"en-sub\">Fixed Lighting</span>"
+                  "html": "Zoom 11º/26º · <strong>Fixos na FOH</strong> <span class=\"en-sub\"><strong>Fixed Lighting</strong></span>"
                 },
                 {
-                  "html": "10 Porta-Filtros <em>Color Frame</em> · 10 Porta-Gobos <em>Gobo holders</em> · 10 Iris"
+                  "html": "10 Porta-Filtros <em>Color Frame</em><br>10 Porta-Gobos <em>Gobo holders</em><br>10 Iris"
                 }
               ]
             },
@@ -2089,7 +2104,7 @@
                   "html": "Zoom 11º/26º"
                 },
                 {
-                  "html": "34 Porta-Filtros <em>Color Frame</em> · 34 Porta-Gobos <em>Gobo holders</em> · 26 Iris",
+                  "html": "34 Porta-Filtros <em>Color Frame</em><br>34 Porta-Gobos <em>Gobo holders</em><br>26 Iris",
                   "rowspan": 2
                 }
               ]
@@ -2126,7 +2141,7 @@
                   "html": "PC 2kW"
                 },
                 {
-                  "html": "8 Porta-Filtros <em>Color Frame</em> · 8 Palas <em>Barndoors</em>"
+                  "html": "8 Porta-Filtros <em>Color Frame</em><br>8 Palas <em>Barndoors</em>"
                 }
               ]
             },
@@ -2143,7 +2158,7 @@
                   "html": "PC 1kW"
                 },
                 {
-                  "html": "40 Porta-Filtros <em>Color Frame</em> · 40 Palas <em>Barndoors</em>",
+                  "html": "40 Porta-Filtros <em>Color Frame</em><br>40 Palas <em>Barndoors</em>",
                   "rowspan": 2
                 }
               ]
@@ -2245,7 +2260,7 @@
                   "class": "col-qty"
                 },
                 {
-                  "html": "30.000 lm; Zoom 4º/52º"
+                  "html": "30.000 lm; Zoom 4º/52º<br>1 Unidade de reserva <em>Spare unit</em>"
                 }
               ]
             },
@@ -2263,7 +2278,7 @@
                   "class": "col-qty"
                 },
                 {
-                  "html": "14x 20W multichip RGBW; Zoom 8º/40º"
+                  "html": "14x 20W multichip RGBW; Zoom 8º/40º<br>2 Unidades de reserva <em>Spare units</em>"
                 }
               ]
             },
@@ -2326,7 +2341,7 @@
                   "class": "col-qty"
                 },
                 {
-                  "html": "1200W"
+                  "html": "—"
                 }
               ]
             },
@@ -2513,6 +2528,12 @@
           ],
           "title": "Distribuição de Sinal e Rede <em>Signal and Network Distribution</em>",
           "type": "info_card"
+        },
+            {
+          "type": "figure",
+          "src": "imagens/plateia-boca-cena.jpg",
+          "alt": "Vista da plateia e boca de cena da Sala Luis Miguel Cintra",
+          "caption": "© Estelle Valente"
         },
         {
           "type": "subchapter",
@@ -3323,7 +3344,7 @@
                   "html": "<a href=\"https://micpedia.com/microphone/akg-se-300-b/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">AKG SE 300 B</a>"
                 },
                 {
-                  "html": "14",
+                  "html": "11",
                   "class": "col-qty"
                 },
                 {
@@ -3929,12 +3950,7 @@
             }
           ]
         },
-        {
-          "type": "figure",
-          "src": "imagens/plateia-boca-cena.jpg",
-          "alt": "Vista da plateia e boca de cena da Sala Luis Miguel Cintra",
-          "caption": "© Estelle Valente"
-        },
+    
         {
           "type": "subchapter",
           "title": "4.8. Tripés e Acessórios de Microfone <em>Microphone Stands &amp; Accessories</em>"
@@ -4175,20 +4191,7 @@
                 }
               ]
             },
-            {
-              "cells": [
-                {
-                  "html": "AKG ST45"
-                },
-                {
-                  "html": "5",
-                  "class": "col-qty"
-                },
-                {
-                  "html": "Base de mesa <span class=\"en-sub\">Table stand</span>"
-                }
-              ]
-            },
+            
             {
               "cells": [
                 {
@@ -4202,6 +4205,20 @@
                   "html": "Claw with Mic Mount"
                 }
               ]
+            },
+            {
+              "cells": [
+                {
+                  "html": "AKG ST45"
+                },
+                {
+                  "html": "5",
+                  "class": "col-qty"
+                },
+                {
+                  "html": "Base de mesa <span class=\"en-sub\">Table stand</span>"
+                }
+              ]
             }
           ]
         }
@@ -4211,10 +4228,17 @@
       "id": "video",
       "title": "5. Vídeo <em>Video</em>",
       "blocks": [
+         {
+          "type": "figure",
+          "src": "imagens/cabine-projecao.jpg",
+          "alt": "Antiga cabine de projeção cinematográfica do São Luiz Teatro Municipal",
+          "caption": "© Estelle Valente"
+        },
         {
           "type": "shared_badge",
           "html": "<strong>Nota:</strong> Equipamento comum aos auditórios  |  <em>Note: Shared Venue Equipment</em>"
         },
+      
         {
           "type": "subchapter",
           "title": "5.1. Projetores e Lentes <em>Projectors &amp; Lenses</em>"
@@ -4223,7 +4247,7 @@
           "type": "table",
           "headers": [
             {
-              "html": "Tipo <em>Type</em>",
+              "html": "Marca <em>Brand</em>",
               "class": ""
             },
             {
@@ -4248,14 +4272,14 @@
                   "rowspan": 4
                 },
                 {
-                  "html": "<a href=\"https://www.epson.pt/pt_PT/produtos/projector/profissional/eb-l1755u/p/22344\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">EB-L1755U</a>"
+                  "html": "<a href=\"https://www.epson.pt/pt_PT/produtos/projector/profissional/eb-l1755u/p/22344\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Epson EB-L1755U</a>"
                 },
                 {
                   "html": "1",
                   "class": "col-qty"
                 },
                 {
-                  "html": "Laser · 15.000 ANSI Lumens"
+                  "html": "Projetor<em>Projector</em> Laser 15.000 ANSI Lumens"
                 }
               ]
             },
@@ -4269,7 +4293,7 @@
                   "class": "col-qty"
                 },
                 {
-                  "html": "Rácio <em>Throw ratio</em> 1,57–2,56:1"
+                  "html": "Lente <em>Lens</em> <em>Throw ratio</em> 1,57–2,56:1"
                 }
               ]
             },
@@ -4283,7 +4307,7 @@
                   "class": "col-qty"
                 },
                 {
-                  "html": "Rácio <em>Throw ratio</em> 0,48–0,57:1"
+                  "html": "Lente <em>Lens</em> <em>Throw ratio</em> 0,48–0,57:1"
                 }
               ]
             },
@@ -4297,7 +4321,7 @@
                   "class": "col-qty"
                 },
                 {
-                  "html": "Stacking frame"
+                  "html": "Acessório <em>Accessorie</em> Stacking frame"
                 }
               ]
             },
@@ -4316,7 +4340,7 @@
                   "class": "col-qty"
                 },
                 {
-                  "html": "Laser · 6.000 ANSI Lumens"
+                  "html": "Projetor<em>Projector</em> Laser 6.000 ANSI Lumens"
                 }
               ]
             },
@@ -4330,7 +4354,7 @@
                   "class": "col-qty"
                 },
                 {
-                  "html": "Rácio <em>Throw ratio</em> 1,70–2,80:1"
+                  "html": "Lente <em>Lens</em> <em>Throw ratio</em> 1,70–2,80:1"
                 }
               ]
             },
@@ -4344,7 +4368,7 @@
                   "class": "col-qty"
                 },
                 {
-                  "html": "Rácio <em>Throw ratio</em> 0,80:1"
+                  "html": "Lente <em>Lens</em> <em>Throw ratio</em> 0,80:1"
                 }
               ]
             }
@@ -4428,7 +4452,7 @@
             }
           ]
         },
-        {
+      {
           "type": "subchapter",
           "title": "5.3. Controlo e Distribuição de Sinal <em>Control &amp; Signal Distribution</em>"
         },
@@ -4489,15 +4513,33 @@
             {
               "cells": [
                 {
-                  "html": "Distribuição HDMI <em>HDMI Distribution</em>",
+                  "html": "Conversão de Sinal <em>Signal Conversion</em>",
+                  "class": "col-type"
+                },
+                {
+                  "html": "<a href=\"https://www.blackmagicdesign.com/pt/products/microconverters/techspecs/W-CONU-09\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Blackmagic Micro Converter BiDirectional SDI/HDMI 3G"
+                },
+                {
+                  "html": "1",
+                  "class": "col-qty"
+                },
+                {
+                  "html": "Bidirecional SDI ↔ HDMI até 1080p60 <span class=\"en-sub\">Bidirectional SDI ↔ HDMI up to 1080p60</span>"
+                }
+              ]
+            },
+            {
+              "cells": [
+                {
+                  "html": "Distribuição e Extensão HDMI <em>HDMI Distribution &amp; Extension</em>",
                   "class": "col-type",
-                  "rowspan": 2
+                  "rowspan": 6
                 },
                 {
-                  "html": "<a href=\"https://www.lindy.eu/Audio-Video/4-Port-HDMI-18G-Splitter\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Lindy 4 Port HDMI 18G Splitter</a>"
+                  "html": "<a href=\"https://www.lindy.eu/Audio-Video/4-Port-HDMI-18G-Splitter\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Lindy 4 Port HDMI 10.2G Splitter</a>"
                 },
                 {
-                  "html": "—",
+                  "html": "4",
                   "class": "col-qty"
                 },
                 {
@@ -4508,7 +4550,7 @@
             {
               "cells": [
                 {
-                  "html": "Cabo HDMI AOC 100m"
+                  "html": "<a href=\"https://www.nanocable.com/pt/producto/cabo-hdmi-v20-aoc-4k60hz-18gbps-a-m-a-m-preto-100-m\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Cabo HDMI AOC 100m"
                 },
                 {
                   "html": "2",
@@ -4518,12 +4560,152 @@
                   "html": "HDMI 2.0 4K@60Hz 18 Gbps"
                 }
               ]
+            },
+            {
+              "cells": [
+                {
+                  "html": "<a href=\"https://manuals.plus/thomann/496918-swissonic-hdmi-cat-extender-80-4k-uhd-manual\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Swissonic HDMI Cat Extender 80 4K"
+                },
+                {
+                  "html": "2",
+                  "class": "col-qty"
+                },
+                {
+                  "html": "Extensor HDMI sobre Cat (até 80 m) <span class=\"en-sub\">HDMI over Cat extender (up to 80 m)</span>"
+                }
+              ]
+            },
+            {
+              "cells": [
+                {
+                  "html": "<a href=\"https://hallresearch.com/product/at-uhd-ex-70c-tx\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Atlona AT-UHD-EX-70C-TX"
+                },
+                {
+                  "html": "2",
+                  "class": "col-qty"
+                },
+                {
+                  "html": "Transmissor HDMI → RJ45 <span class=\"en-sub\">HDMI → RJ45 transmitter</span>"
+                }
+              ]
+            },
+            {
+              "cells": [
+                {
+                  "html": "<a href=\"https://www.markertek.com/Attachments/Manuals/Atlona/AT-UHD-EX-100CE-RX-Manual.pdf?srsltid=AY6E960drv-59TvDrc2FmP7iH4amKe_eN_-8BugHtgfFqvsFBvp9y52u\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Atlona AT-UHD-EX-100CE-RX"
+                },
+                {
+                  "html": "2",
+                  "class": "col-qty"
+                },
+                {
+                  "html": "Recetor RJ45 → HDMI <span class=\"en-sub\">RJ45 → HDMI receiver</span>"
+                }
+              ]
+            },
+            {
+              "cells": [
+                {
+                  "html": "<a href=\"https://www.lindy.eu/Audio-Video/100m-Cat-6-HDMI-4K60-Audio-IR-RS-232-HDBaseT-KVM-Extender\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Lindy HDMI 4K Extender Premium C6 100m"
+                },
+                {
+                  "html": "1",
+                  "class": "col-qty"
+                },
+                {
+                  "html": "Par emissor/recetor sobre Cat6 (até 100 m) <span class=\"en-sub\">TX/RX kit over Cat6 (up to 100 m)</span>"
+                }
+              ]
             }
+          ]
+        },
+               {
+          "type": "subchapter",
+          "title": "5.4. Led Wall para Legendas <em>Subtitles Led Wall</em>"
+        },
+        {
+          "type": "table",
+          "headers": [
+            {
+              "html": "Tipo <em>Type</em>",
+              "class": ""
+            },
+            {
+              "html": "Modelo <em>Model</em>",
+              "class": ""
+            },
+            {
+              "html": "Qtd. <em>Qty</em>",
+              "class": "col-center"
+            },
+            {
+              "html": "Observações <em>Notes</em>",
+              "class": ""
+            }
+          ],
+          "rows": [
+            {
+              "cells": [
+                {
+                  "html": "Painéis <em>Panels</em>",
+                  "class": "col-type"
+                  
+                },
+                {
+                  "html": "<a href=\"https://bigpixel.pt/produto/video-led-p3-9mm-outdoor-serie-ryv-4cfa77ea\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Bigpixel Video Led RYV</a>"
+                },
+                {
+                  "html": "4",
+                  "class": "col-qty"
+                },
+                {
+                  "html": "100x50 cm; P3,9 mm"
+                }
+              ]
+            },
+            {
+              "cells": [
+                {
+                  "html": "Processador <em>Processor</em>",
+                  "class": "col-type"
+                  
+                },
+                {
+                  "html": "<a href=\"https://bigpixel.pt/produto/novastar-tb40\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">TB40 Novastar</a>"
+                },
+                {
+                  "html": "1",
+                  "class": "col-qty"
+                },
+                {
+                  "html": "—"
+                }
+              ]
+            },
+            {
+              "cells": [
+                {
+                  "html": "Suporte de chão <em>Ground support</em>",
+                  "class": "col-type"                  
+                },
+                {
+                  "html": "Bigpixel"
+                },
+                {
+                  "html": "2",
+                  "class": "col-qty"
+                },
+                {
+                  "html": "Suporte de chão para painéis LED<em><br>Ground support system for LED wall panels</em></span>"
+                }
+              ]
+            }
+            
           ]
         },
         {
           "type": "subchapter",
-          "title": "5.4. Ecrãs e Acessórios <em>Screens &amp; Accessories</em>"
+          "title": "5.5. Ecrãs e Acessórios <em>Screens &amp; Accessories</em>"
         },
         {
           "type": "table",
@@ -4565,13 +4747,8 @@
               ]
             }
           ]
-        },
-        {
-          "type": "figure",
-          "src": "imagens/cabine-projecao.jpg",
-          "alt": "Antiga cabine de projeção cinematográfica do São Luiz Teatro Municipal",
-          "caption": "© Estelle Valente"
         }
+     
       ]
     },
     {
@@ -4712,12 +4889,70 @@
                   "html": "—"
                 },
                 {
-                  "html": "1",
+                  "html": "2",
                   "class": "col-qty"
                 },
                 {
                   "html": "Preto e branco <span class=\"en-sub\">B&amp;W</span>"
                 }
+              ]
+            }
+          ]
+        }    
+        
+      ]
+      
+    },
+    {
+      "id": "anexos",
+      "title": "7. ANEXOS <em>ANNEXES</em>",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "Documentação complementar, plantas técnicas e ficheiros de apoio.</a><br> <span class=\"en-sub\">Supplementary documentation, technical drawings, and supporting files.</span>"
+        },
+        {
+          "type": "table",
+          "headers": [
+            {
+              "html": "Documento <em>Document</em>",
+              "class": ""
+            },
+            {
+              "html": "Descrição / Ligação <em>Description / Link</em>",
+              "class": ""
+            }
+          ],
+          "rows": [
+            {
+              "cells": [
+                {
+                  "html": "Desenhos Técnicos <em>Technical drawings</em>",
+                  "class": "col-type",
+                  "rowspan": 2
+                },
+                {
+                  "html": "<a href=\"anexos/SLTM_SLMC_TechDrawings__2026_2027.pdf\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Desenhos Técnicos <em>Technical drawings</em></a> (PDF)"
+                }
+              ]
+            },
+            {
+              "cells": [
+                
+                {
+                  "html": "<a href=\"anexos/SLTM_SLMC_TechDrawings__2026_2027.dwg\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Desenhos Técnicos <em>Technical drawings</em></a> (DWG)"
+                }
+              ]
+            },
+            {
+              "cells": [
+                {
+                  "html": "Guia do São Luiz <em>São Luiz Guide</em>",
+                  "class": "col-type"
+                },
+                {
+                  "html": "<a href=\"https://guia-saoluiz.my.canva.site/guia\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"spec-link\">Guia do São Luiz <em>São Luiz Giude</em></a>"
+              }
               ]
             }
           ]
